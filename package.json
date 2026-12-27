@@ -1,0 +1,26 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "This portfolio is a personal website for Dhyey Trivedi, a BCA Semester 6 student at L J College of Computer Applications and an aspiring software developer. Built with HTML, it presents Dhyey's profile, skills in Python, JavaScript, PHP, HTML5, CSS, React, Git, GitHub, and VS Code, education, internship project work, and contact information, with sections for About, Projects, Skills, Education, and Contact.",
+  "main": "script.js",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./input.css -o ./style.css",
+    "dev": "npx @tailwindcss/cli -i ./input.css -o ./style.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhyeytrivediljcca-gif/portfolio-intern.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dhyeytrivediljcca-gif/portfolio-intern/issues"
+  },
+  "homepage": "https://github.com/dhyeytrivediljcca-gif/portfolio-intern#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,14 +1,29 @@
+console.log("JavaScript is connected!");
 const menuToggle = document.querySelector("#menu-toggle");
-
 const navMenu = document.querySelector("#nav-menu");
 
 menuToggle.addEventListener("click", function () {
 
-    navMenu.classList.toggle("active");
+    navMenu.classList.toggle("hidden");
 
-    const isOpen = navMenu.classList.contains("active");
+    const isOpen = !navMenu.classList.contains("hidden");
 
     menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+// Close menu after clicking a navigation link
+const navLinks = navMenu.querySelectorAll("a");
+
+navLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navMenu.classList.add("hidden");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
 
 });
 
@@ -18,29 +33,25 @@ const themeToggle = document.querySelector("#theme-toggle");
 const savedTheme = localStorage.getItem("theme") || "light";
 
 // Apply saved theme
-document.documentElement.setAttribute("data-theme", savedTheme);
+document.documentElement.classList.toggle("dark", savedTheme === "dark");
 
 // Update button text
 themeToggle.textContent =
     savedTheme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
 
-// Toggle theme on click
+// Toggle theme
 themeToggle.addEventListener("click", function () {
 
-    const currentTheme =
-        document.documentElement.getAttribute("data-theme");
+    const isDark = document.documentElement.classList.toggle("dark");
 
-    const newTheme = currentTheme === "dark" ? "light" : "dark";
+    const newTheme = isDark ? "dark" : "light";
 
-    document.documentElement.setAttribute("data-theme", newTheme);
-
-    // Save theme in browser
     localStorage.setItem("theme", newTheme);
 
     themeToggle.textContent =
-        newTheme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
-});
+        isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
 
+});
 const contactForm = document.querySelector("#contact-form");
 
 const nameInput = document.querySelector("#name");

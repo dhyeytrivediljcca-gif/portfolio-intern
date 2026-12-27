@@ -12,235 +12,348 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-        <script src="script.js" defer></script>
-    <header>
+      
+<header class="bg-slate-900 text-white px-6 py-5 md:px-12">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+
+        <div>
+            <h1 class="text-2xl font-bold">Dhyey Trivedi</h1>
+            <p class="text-sm text-slate-300 mt-1">
+                Computer Application | Aspiring Software Developer
+            </p>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button id="theme-toggle" type="button"
+                class="rounded-lg border border-slate-600 px-4 py-2 hover:bg-slate-700 transition">
+                🌙 Dark Mode
+            </button>
+
             <button id="menu-toggle" aria-label="Toggle navigation"
-        aria-expanded="false">
-    ☰
-</button>
-        <button id="theme-toggle" type="button">
-    🌙 Dark Mode
-</button>
-            <h1>Dhyey Trivedi</h1>
-            <p>Computer Application | Aspiring Software Developer</p>
-            <nav id="nav-menu">
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Education</a>
-                <a href="#contact">Contact</a>
-            </nav>
-    </header>
+                aria-expanded="false"
+                class="rounded-lg border border-slate-600 px-4 py-2 md:hidden">
+                ☰
+            </button>
+        </div>
+
+    </div>
+
+    <nav id="nav-menu" class="hidden flex-col gap-4 mt-5 md:flex md:flex-row md:gap-8">
+        <a href="#about" class="hover:text-blue-400 transition">About</a>
+        <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+        <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+        <a href="#education" class="hover:text-blue-400 transition">Education</a>
+        <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+    </nav>
+</header>
+
     <main>
 
-    <section id="about">
+    
+<section id="about" class="bg-slate-50 dark:bg-slate-950 dark:text-white">
 
-        <h2>About Me</h2>
+    <div class="mx-auto max-w-6xl">
 
-        <img
-            src="WhatsApp Image 2026-12-18 at 6.34.19 AM.jpeg"
-            alt="Profile photo of Dhyey Trivedi"
-            width="200"
-        >
+        <h2 class="mb-10 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">
+            About Me
+        </h2>
 
-        <p>
-            Hello! My name is Dhyey Trivedi.
-            I am a BCA Semester 6 student at
-            L J College of Computer Applications.
-        </p>
+        <div class="flex flex-col items-center gap-10 md:flex-row">
 
-        <p>
-            I am interested in web development,
-            technologies and full stack development.
-            I enjoy building projects and learning
-            new technologies.
-        </p>
+            <img
+                src="WhatsApp Image 2026-12-18 at 6.34.19 AM.jpeg"
+                alt="Profile photo of Dhyey Trivedi"
+                class="h-52 w-52 rounded-2xl object-cover shadow-lg"
+            >
 
-        <p>
-            My goal is to become an AI specialist
-            and develop useful technology solutions.
-        </p>
+            <div class="max-w-2xl space-y-5 text-base leading-8 text-slate-600 dark:text-white">
 
-    </section>
-    <section id="skills">
+                <p>
+                    Hello! My name is Dhyey Trivedi.
+                    I am a BCA Semester 6 student at
+                    L J College of Computer Applications.
+                </p>
 
-    <h2>My Skills</h2>
+                <p>
+                    I am interested in web development,
+                    technologies and full stack development.
+                    I enjoy building projects and learning
+                    new technologies.
+                </p>
 
-    <div class="skill-grid">
+                <p>
+                    My goal is to become an AI specialist
+                    and develop useful technology solutions.
+                </p>
 
-        <article class="skill-card">
+            </div>
 
-    <h3>Programming Languages</h3>
-
-    <ul>
-        <li>Python</li>
-        <li>JavaScript</li>
-        <li>PHP</li>
-    </ul>
-    </article>
-
-    <article class="skill-card">
-    <h3>Web Technologies</h3>
-
-    <ul>
-        <li>HTML5</li>
-        <li>CSS</li>
-        <li>React</li>
-    </ul>
-    </article>
-    <article class="skill-card">
-    <h3>Tools</h3>
-
-    <ul>
-        <li>Git</li>
-        <li>GitHub</li>
-        <li>VS Code</li>
-    </ul>
-    </article>
+        </div>
     </div>
 
 </section>
-<section id="projects">
 
-    <h2>My Projects</h2>
-    <div class="project-grid">
-    <article class="project-card">
+   
+<section id="skills" class="bg-white dark:bg-slate-900 dark:text-white">
 
-        <h3>Interntracker</h3>
+    <div class="mx-auto max-w-6xl">
 
-        <p>
-            A college internship management platform
-            designed to help students track their
-            internship activities and weekly tasks.
-        </p>
+        <h2 class="mb-10 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">
+            My Skills
+        </h2>
 
-        <a href="https://github.com/dhyeytrivediljcca-gif/interntracker.git">
-            View Project
-        </a>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
 
-    </article>
+            <article class="rounded-xl border border-slate-200 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:text-white">
+
+                <h3 class="mb-5 text-xl font-semibold text-slate-900 dark:text-white">
+                    Programming Languages
+                </h3>
+
+                <ul class="space-y-3 text-slate-600 dark:text-white">
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                    <li>PHP</li>
+                </ul>
+
+            </article>
+
+            <article class="rounded-xl border border-slate-200 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:text-white">
+
+                <h3 class="mb-5 text-xl font-semibold text-slate-900 dark:text-white">
+                    Web Technologies
+                </h3>
+
+                <ul class="space-y-3 text-slate-600 dark:text-white">
+                    <li>HTML5</li>
+                    <li>CSS</li>
+                    <li>React</li>
+                </ul>
+
+            </article>
+
+            <article class="rounded-xl border border-slate-200 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:text-white">
+
+                <h3 class="mb-5 text-xl font-semibold text-slate-900 dark:text-white">
+                    Tools
+                </h3>
+
+                <ul class="space-y-3 text-slate-600 dark:text-white ">
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>VS Code</li>
+                </ul>
+
+            </article>
+
+        </div>
+
     </div>
 
-
-</section>
-<section id="education">
-
-    <h2>My Education</h2>
-
-    <article>
-
-        <h3>Bachelor of Computer Applications</h3>
-
-        <p>
-            L J College of Computer Applications
-        </p>
-
-        <p>
-            Gujarat University
-        </p>
-
-        <p>
-            Currently pursuing Semester 6.
-        </p>
-
-    </article>
-
-    <article>
-
-        <h3>Higher Secondary Education</h3>
-
-        <p>
-            General Stream
-        </p>
-
-    </article>
-
 </section>
 
-```html
-<section id="contact">
+<section id="projects" class="bg-slate-50 dark:bg-slate-950 dark:text-white">
 
-    <h2>Get In Touch</h2>
+    <div class="mx-auto max-w-6xl">
 
-    <p>
-        Have a project in mind or want to collaborate?
-        Feel free to reach out. I'd love to hear from you!
-    </p>
+        <h2 class="mb-10 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">
+            My Projects
+        </h2>
 
-    <form id="contact-form" action="#" method="post" novalidate>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
 
-        <!-- Name Field -->
-        <div class="form-group">
-            <label for="name">Your Name</label>
+            <article class="rounded-xl border border-slate-200 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
 
-            <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Enter your full name"
-                autocomplete="name"
-            >
+                <h3 class="mb-4 text-2xl font-bold text-slate-900">
+                    Interntracker
+                </h3>
 
-            <small class="error-message" id="name-error"></small>
+                <p class="mb-6 leading-7 text-slate-600">
+                    A college internship management platform
+                    designed to help students track their
+                    internship activities and weekly tasks.
+                </p>
+
+                <a
+                    href="https://github.com/dhyeytrivediljcca-gif/interntracker.git"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-block rounded-lg bg-blue-600 px-5 py-3 font-medium text-white transition hover:bg-blue-700">
+                    View Project →
+                </a>
+
+            </article>
+
         </div>
 
-        <!-- Email Field -->
-        <div class="form-group">
-            <label for="email">Your Email</label>
+    </div>
 
-            <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Enter your email address"
-                autocomplete="email"
-            >
+</section>
 
-            <small class="error-message" id="email-error"></small>
+<section id="education" class="bg-white dark:bg-slate-900 dark:text-white">
+
+    <div class="mx-auto max-w-6xl">
+
+        <h2 class="mb-10 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">
+            My Education
+        </h2>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+            <article class="rounded-xl border border-slate-200 p-7 shadow-sm">
+
+                <h3 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">
+                    Bachelor of Computer Applications
+                </h3>
+
+                <p class="mb-2 text-slate-600 dark:text-white">
+                    L J College of Computer Applications
+                </p>
+
+                <p class="mb-2 text-slate-600 dark:text-white">
+                    Gujarat University
+                </p>
+
+                <p class="mt-4 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-blue-700">
+                    Currently pursuing Semester 6
+                </p>
+
+            </article>
+
+            <article class="rounded-xl border border-slate-200 p-7 shadow-sm dark:text-white">
+
+                <h3 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">
+                    Higher Secondary Education
+                </h3>
+
+                <p class="text-slate-600 dark:text-white">
+                    General Stream
+                </p>
+
+            </article>
+
         </div>
 
-        <!-- Message Field -->
-        <div class="form-group">
-            <label for="message">Your Message</label>
+    </div>
 
-            <textarea
-                id="message"
-                name="message"
-                rows="5"
-                placeholder="Write your message here..."
-            ></textarea>
+</section>
 
-            <small class="error-message" id="message-error"></small>
-        </div>
 
-        <button type="submit">Send Message</button>
+<section id="contact" class="bg-slate-50 dark:bg-slate-950 dark:text-white">
 
-        <p id="form-success" role="status"></p>
+    <div class="mx-auto max-w-3xl">
 
-    </form>
+        <h2 class="mb-5 text-3xl font-bold text-slate-900 md:text-4xl dark:text-white">
+            Get In Touch
+        </h2>
+
+        <p class="mb-10 leading-7 text-slate-600 dark:text-white">
+            Have a project in mind or want to collaborate?
+            Feel free to reach out. I'd love to hear from you!
+        </p>
+
+        <form id="contact-form" action="#" method="post" novalidate
+            class="space-y-6">
+
+            <div class="space-y-2">
+                <label for="name" class="block font-medium text-slate-700 dark:text-white ">
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                >
+
+                <small class="error-message text-sm text-red-600" id="name-error"></small>
+            </div>
+
+            <div class="space-y-2">
+                <label for="email" class="block font-medium text-slate-700 dark:text-white">
+                    Your Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                >
+
+                <small class="error-message text-sm text-red-600" id="email-error"></small>
+            </div>
+
+            <div class="space-y-2">
+                <label for="message" class="block font-medium text-slate-700 dark:text-white">
+                    Your Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+                ></textarea>
+
+                <small class="error-message text-sm text-red-600" id="message-error"></small>
+            </div>
+
+            <button
+                type="submit"
+                class="rounded-lg bg-blue-600 px-7 py-3 font-semibold text-white transition hover:bg-blue-700">
+                Send Message
+            </button>
+
+            <p id="form-success" role="status" class="text-sm font-medium text-green-600"></p>
+
+        </form>
+
+    </div>
 
 </section>
 
 <footer>
 
-    <p>
-        © 2026 Dhyey Trivedi. All Rights Reserved.
-    </p>
+   
+<footer class="bg-slate-900 px-6 py-10 text-white md:px-12">
 
-    <p>
-        <a href="https://github.com/dhyeytrivediljcca-gif">
-            GitHub
-        </a>
-    </p>
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 md:flex-row">
 
-    <p>
-        <a href="mailto:dhyeytrivedi.ljcca@gmail.com">
-            Email Me
-        </a>
-    </p>
+        <p class="text-center text-sm text-slate-400">
+            © 2026 Dhyey Trivedi. All Rights Reserved.
+        </p>
+
+        <div class="flex gap-6">
+
+            <a
+                href="https://github.com/dhyeytrivediljcca-gif"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-slate-300 transition hover:text-blue-400">
+                GitHub
+            </a>
+
+            <a
+                href="mailto:dhyeytrivedi.ljcca@gmail.com"
+                class="text-slate-300 transition hover:text-blue-400">
+                Email Me
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
 
 </footer>
 </main>
-
+<script src="script.js" defer></script>
 </body>
 </html>
