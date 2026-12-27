@@ -85,3 +85,127 @@ nav a {
     }
 
 }
+#menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 599px) {
+
+    #menu-toggle {
+        display: block;
+        margin: 15px auto;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --primary: #020617;
+    --accent: #60A5FA;
+    --background: #0F172A;
+    --white: #1E293B;
+    --text: #E2E8F0;
+}
+
+/* Theme transition */
+body {
+    background-color: var(--background);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+/* Contact Section */
+
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+#contact > p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+#contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.error-message {
+    display: block;
+    color: #DC2626;
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 16px;
+}
+
+#contact-form button {
+    background: var(--accent);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#contact-form button:hover {
+    opacity: 0.9;
+}
+
+#form-success {
+    color: #16A34A;
+    margin-top: 15px;
+}
